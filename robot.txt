@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pulsedm.github.io/baby-vaccine-calc/sitemap.xml
